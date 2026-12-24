@@ -1,0 +1,26 @@
+[project]
+name = "erag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "S-PANDIYAN", email = "pandiyanshanmugam3105@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pypdf>=7.4.2",
+    "pymupdf>=2.3",
+    "langchain>=1.0.0",
+    "langchain-core>=1.0.0",
+    "langchain-community>=0.4.0",
+    "langchain-openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "ipykernel>=7.0.0",
+]
+
+[project.scripts]
+erag = "erag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
